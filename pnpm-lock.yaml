@@ -28,8 +28,8 @@ importers:
         specifier: 9.6.1
         version: 9.6.1
       '@types/eslint-config-prettier':
-        specifier: 6.11.3
-        version: 6.11.3
+        specifier: 10.1.8
+        version: 10.1.8(eslint@10.9.1)
       '@types/localtunnel':
         specifier: 2.0.4
         version: 2.0.4
@@ -46,11 +46,11 @@ importers:
         specifier: 10.9.1
         version: 10.9.1
       eslint-config-prettier:
-        specifier: 10.1.8
-        version: 10.1.8(eslint@10.9.1)
+        specifier: 10.2.0
+        version: 10.2.0(eslint@10.9.1)
       eslint-plugin-prettier:
         specifier: 5.5.6
-        version: 5.5.6(@types/eslint@9.6.1)(eslint-config-prettier@10.1.8(eslint@10.9.1))(eslint@10.9.1)(prettier@3.9.6)
+        version: 5.5.6(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@10.9.1))(eslint@10.9.1)(prettier@3.9.6)
       eslint-plugin-unicorn:
         specifier: 73.0.0
         version: 73.0.0(eslint@10.9.1)
@@ -692,8 +692,9 @@ packages:
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
 
-  '@types/eslint-config-prettier@6.11.3':
-    resolution: {integrity: sha512-3wXCiM8croUnhg9LdtZUJQwNcQYGWxxdOWDjPe1ykCqJFPVpzAKfs/2dgSoCtAvdPeaponcWPI7mPcGGp9dkKQ==}
+  '@types/eslint-config-prettier@10.1.8':
+    resolution: {integrity: sha512-6A3FBC0qx8eijTpXEoNdrGwWsle9f/N1k58GaH1FblB5EbQxRKdzDsoBDkqbx9MEUNqjUUUjHGpZVscpRR90zQ==}
+    deprecated: This is a stub types definition. eslint-config-prettier provides its own type definitions, so you do not need this installed.
 
   '@types/eslint@9.6.1':
     resolution: {integrity: sha512-FXx2pKgId/WyYo2jXw63kk7/+TY7u7AziEJxJAnSFzHlqTAS3Ync6SvgYAN/k4/PQpnnVuzoMuVnByKK2qp0ag==}
@@ -964,8 +965,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -1949,7 +1950,11 @@ snapshots:
     dependencies:
       '@types/ms': 2.1.0
 
-  '@types/eslint-config-prettier@6.11.3': {}
+  '@types/eslint-config-prettier@10.1.8(eslint@10.9.1)':
+    dependencies:
+      eslint-config-prettier: 10.2.0(eslint@10.9.1)
+    transitivePeerDependencies:
+      - eslint
 
   '@types/eslint@9.6.1':
     dependencies:
@@ -2260,11 +2265,11 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.9.1):
+  eslint-config-prettier@10.2.0(eslint@10.9.1):
     dependencies:
       eslint: 10.9.1
 
-  eslint-plugin-prettier@5.5.6(@types/eslint@9.6.1)(eslint-config-prettier@10.1.8(eslint@10.9.1))(eslint@10.9.1)(prettier@3.9.6):
+  eslint-plugin-prettier@5.5.6(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@10.9.1))(eslint@10.9.1)(prettier@3.9.6):
     dependencies:
       eslint: 10.9.1
       prettier: 3.9.6
@@ -2272,7 +2277,7 @@ snapshots:
       synckit: 0.11.13
     optionalDependencies:
       '@types/eslint': 9.6.1
-      eslint-config-prettier: 10.1.8(eslint@10.9.1)
+      eslint-config-prettier: 10.2.0(eslint@10.9.1)
 
   eslint-plugin-unicorn@73.0.0(eslint@10.9.1):
     dependencies:
